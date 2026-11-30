@@ -1,17 +1,1 @@
-{
-  "rules": [
-    {
-      "rulePriority": 1,
-      "description": "expire-untagged-mock-marker",
-      "selection": {
-        "tagStatus": "untagged",
-        "countType": "sinceImagePushed",
-        "countUnit": "days",
-        "countNumber": 1
-      },
-      "action": {
-        "type": "expire"
-      }
-    }
-  ]
-}
+{ "rules": [{ "description": "dummy" }] }
