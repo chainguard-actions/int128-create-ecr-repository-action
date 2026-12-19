@@ -1,6 +1,16 @@
 {
   "owner": "int128",
   "repo": "create-ecr-repository-action",
-  "version": "",
-  "url": "https://github.com/int128/create-ecr-repository-action"
+  "version": "v1.520.0",
+  "commit_sha": "15dd58ca798c026af906d0c0ff4844e062412846",
+  "url": "https://github.com/int128/create-ecr-repository-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/create-ecr-repository-action/v1.520.0/sha256-1b3a421b7bec13022ea05f0a5d26c99939543528edd53cb7646167557c402b73.tar.gz",
+    "sha256": "1b3a421b7bec13022ea05f0a5d26c99939543528edd53cb7646167557c402b73",
+    "size_bytes": 1012429
+  }
 }
