@@ -59,6 +59,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.519.0 | [`v1.519.0`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/tree/v1.519.0) | [`15e7241`](https://github.com/int128/create-ecr-repository-action/commit/15e724130ce746902984d22fe1881f759197baab) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/blob/v1.519.0/HARDENING.md) |
 | v1.520.0 | [`v1.520.0`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/tree/v1.520.0) | [`15dd58c`](https://github.com/int128/create-ecr-repository-action/commit/15dd58ca798c026af906d0c0ff4844e062412846) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/blob/v1.520.0/HARDENING.md) |
 | v1.521.0 | [`v1.521.0`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/tree/v1.521.0) | [`8426b36`](https://github.com/int128/create-ecr-repository-action/commit/8426b3699b604baf7d5b9cb4f1328d06119a29e7) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/blob/v1.521.0/HARDENING.md) |
+| v1.522.0 | [`v1.522.0`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/tree/v1.522.0) | [`952abd2`](https://github.com/int128/create-ecr-repository-action/commit/952abd2f929188aa69b6fb2eb59a00b6de5394c5) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-create-ecr-repository-action/blob/v1.522.0/HARDENING.md) |
 
 ## Privacy
 
